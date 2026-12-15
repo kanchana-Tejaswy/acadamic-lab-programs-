@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables - rowspan</title>
+    <style>
+        table {
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 14px;
+            text-align: left;
+        }
+        table {
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <table id="prices">
+        <tr>
+            <th>Category</th>
+            <th>Item</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td rowspan="2">Fruits</td>
+            <td>Apple</td>
+            <td>120</td>
+        </tr>
+        <tr>
+            <td>Banana</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>Vegetables</td>
+            <td>Carrot</td>
+            <td>40</td>
+        </tr>
+    </table>
+
+</body>
+</html>
